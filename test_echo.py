@@ -54,7 +54,7 @@ def test_post_json(base_url):
     assert data["json"] == payload
 
 
-def test_put_with_get(base_url):
+def test_post_with_get_returns_404(base_url):
     # проверяю что два метода сразу выдают код 404
 
     response = requests.post(f"{base_url}/get")
