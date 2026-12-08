@@ -187,7 +187,6 @@ def test_post_text(base_url):
     "and returned by the endpoint."
 )
 def test_custom_headers(base_url):
-
     headers = {
         "Course": "Python",
         "Student": "TestUser"
